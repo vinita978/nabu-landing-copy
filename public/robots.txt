@@ -1,0 +1,24 @@
+# Robots.txt for nabu.co.in
+# https://nabu.co.in
+
+User-agent: *
+Allow: /
+
+# Disallow admin and API routes
+Disallow: /api/
+Disallow: /admin/
+Disallow: /_next/
+Disallow: /test-errors/
+
+# Allow important pages
+Allow: /products
+Allow: /services/
+Allow: /shop/
+Allow: /pricing
+Allow: /contact
+
+# Sitemap location
+Sitemap: https://nabu.co.in/sitemap.xml
+
+# Crawl delay for better server performance
+Crawl-delay: 1

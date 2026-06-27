@@ -1,0 +1,286 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 14% 16%;
+
+    --logo-green: 75 92% 61%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 14% 16%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 14% 16%;
+
+    --primary: 142 85% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 16% 96%;
+    --secondary-foreground: 222 14% 16%;
+
+    --muted: 220 16% 96%;
+    --muted-foreground: 220 8% 46%;
+
+    --accent: 142 85% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 142 85% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 220 8% 46%;
+    --sidebar-primary: 142 85% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 16% 96%;
+    --sidebar-accent-foreground: 222 14% 16%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 142 85% 45%;
+
+    /* Custom fintech colors */
+    --brand-green: 142 85% 45%;
+    --brand-light-green: 142 70% 92%;
+    --neutral-50: 220 20% 98%;
+    --neutral-100: 220 16% 96%;
+    --neutral-200: 220 13% 91%;
+    --neutral-300: 220 9% 82%;
+    --neutral-400: 220 8% 64%;
+    --neutral-500: 220 8% 46%;
+    --neutral-600: 220 12% 36%;
+    --neutral-700: 220 16% 24%;
+    --neutral-800: 222 14% 16%;
+    --neutral-900: 224 17% 8%;
+  }
+
+  .dark {
+    --background: 224 17% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 222 14% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 222 14% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 142 85% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 16% 16%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 220 16% 16%;
+    --muted-foreground: 220 8% 64%;
+
+    --accent: 142 85% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 16% 24%;
+    --input: 220 16% 24%;
+    --ring: 142 85% 45%;
+
+    --sidebar-background: 222 14% 12%;
+    --sidebar-foreground: 220 8% 64%;
+    --sidebar-primary: 142 85% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 220 16% 16%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 220 16% 24%;
+    --sidebar-ring: 142 85% 45%;
+
+    /* Custom fintech colors - dark mode */
+    --brand-green: 142 85% 45%;
+    --brand-light-green: 142 70% 15%;
+    --neutral-50: 224 17% 8%;
+    --neutral-100: 222 14% 12%;
+    --neutral-200: 220 16% 16%;
+    --neutral-300: 220 16% 24%;
+    --neutral-400: 220 12% 36%;
+    --neutral-500: 220 8% 46%;
+    --neutral-600: 220 8% 64%;
+    --neutral-700: 220 9% 82%;
+    --neutral-800: 220 13% 91%;
+    --neutral-900: 0 0% 98%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .animate-fade-in {
+    animation: fadeIn 0.6s ease-out;
+  }
+
+  .animate-slide-up {
+    animation: slideUp 0.8s ease-out;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .hover-lift {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow:
+      0 20px 25px -5px rgba(0, 0, 0, 0.1),
+      0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  }
+
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(90deg,
+        transparent,
+        hsl(var(--brand-green)),
+        transparent);
+    background-size: 200% 1px;
+    background-position: 200% 0;
+    background-repeat: no-repeat;
+    animation: borderSlide 3s ease-in-out infinite;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(135deg,
+        hsl(var(--brand-green)),
+        hsl(var(--brand-green)) 50%,
+        hsl(var(--neutral-600)));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .bg-grid {
+    background-image: radial-gradient(circle,
+        hsl(var(--neutral-200)) 1px,
+        transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  /* Orbiting icons along CSS Motion Path for orbital arc effect */
+  @keyframes orbit {
+    to {
+      offset-distance: 100%;
+    }
+  }
+
+  .icon-orbit {
+    position: absolute;
+    animation-name: orbit;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    will-change: offset-distance;
+  }
+
+  .icon-orbit.fast {
+    animation-duration: 16s;
+  }
+
+  .icon-orbit.med {
+    animation-duration: 22s;
+  }
+
+  .icon-orbit.slow {
+    animation-duration: 28s;
+  }
+
+  .icon-fade {
+    filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.15));
+  }
+
+  /* Hide scrollbar but keep functionality */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes borderSlide {
+  0% {
+    background-position: 200% 0;
+  }
+
+  50% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}

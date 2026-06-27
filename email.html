@@ -1,0 +1,772 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Your Nabu Vouchers Are Ready!</title>
+    <style>
+      @media screen and (max-width: 600px) {
+        .container {
+          width: 100% !important;
+        }
+        .sm-block {
+          display: block !important;
+          width: 100% !important;
+        }
+        .px-24 {
+          padding-left: 16px !important;
+          padding-right: 16px !important;
+        }
+        .py-16 {
+          padding-top: 12px !important;
+          padding-bottom: 12px !important;
+        }
+        .center {
+          text-align: left !important;
+        }
+        .table-responsive thead {
+          display: none !important;
+        }
+        .table-responsive tr {
+          display: block !important;
+          margin-bottom: 12px !important;
+          border: 1px solid #e5e7eb !important;
+          border-radius: 12px !important;
+          overflow: hidden !important;
+        }
+        .table-responsive td {
+          display: block !important;
+          padding: 10px 16px !important;
+          border-bottom: 1px solid #f1f5f9 !important;
+        }
+        .table-responsive td:last-child {
+          border-bottom: none !important;
+        }
+        .label {
+          display: block !important;
+          font-weight: 700 !important;
+          color: #1f2937 !important;
+          margin-bottom: 4px !important;
+          font-size: 11px !important;
+          text-transform: uppercase !important;
+          letter-spacing: 0.5px !important;
+        }
+        .hero-text {
+          font-size: 24px !important;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      background-color: #f9fafb;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    "
+  >
+    <table
+      role="presentation"
+      cellpadding="0"
+      cellspacing="0"
+      border="0"
+      width="100%"
+      style="background-color: #f9fafb"
+    >
+      <tr>
+        <td align="center" style="padding: 32px 16px">
+          <!-- Container -->
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="600"
+            class="container"
+            style="
+              width: 600px;
+              max-width: 600px;
+              background-color: #ffffff;
+              border-radius: 16px;
+              overflow: hidden;
+              box-shadow:
+                0 4px 6px -1px rgba(0, 0, 0, 0.05),
+                0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            "
+          >
+            <!-- Neon Top Bar -->
+            <tr>
+              <td
+                style="
+                  height: 6px;
+                  background: #11d459;
+                  line-height: 6px;
+                  font-size: 0;
+                "
+              >
+                &nbsp;
+              </td>
+            </tr>
+
+            <!-- Header with Logo -->
+            <tr>
+              <td style="padding: 32px 32px 24px 32px">
+                <table
+                  role="presentation"
+                  width="100%"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                >
+                  <tr>
+                    <td align="left">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td
+                            style="
+                              width: 44px;
+                              height: 44px;
+                              text-align: center;
+                              vertical-align: middle;
+                              padding: 0;
+                              overflow: hidden;
+                            "
+                          >
+                            <img
+                              src="https://nabu.co.in/logo/Light_BG.png"
+                              alt="Nabu Logo"
+                              style="
+                                height: 100%;
+                                object-fit: cover;
+                                border-radius: 12px;
+                              "
+                            />
+                          </td>
+                          <td
+                            style="padding-left: 12px; vertical-align: middle"
+                          >
+                            <span
+                              style="
+                                font-family: Arial, Helvetica, sans-serif;
+                                font-size: 22px;
+                                font-weight: 700;
+                                color: #111827;
+                                letter-spacing: -0.5px;
+                              "
+                              >Nabu</span
+                            >
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td align="right">
+                      <div
+                        style="
+                          background-color: #caf740;
+                          padding: 6px 14px;
+                          border-radius: 20px;
+                          display: inline-block;
+                        "
+                      >
+                        <span
+                          style="
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 11px;
+                            color: #000;
+                            font-weight: 600;
+                            text-transform: uppercase;
+                            letter-spacing: 0.5px;
+                          "
+                          >Order Confirmation</span
+                        >
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Hero Section -->
+            <tr>
+              <td style="padding: 0 32px 24px 32px">
+                <p
+                  style="
+                    margin: 0;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 15px;
+                    line-height: 1.6;
+                    color: #6b7280;
+                  "
+                >
+                  Hi
+                  <strong style="color: #111827">{{customerName}}</strong
+                  >,<br />
+                  Thanks for choosing Nabu! Your digital vouchers have been
+                  processed and are ready to use.
+                </p>
+              </td>
+            </tr>
+
+            <!-- Order Info Cards -->
+            <tr>
+              <td style="padding: 0 32px 24px 32px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="width: 33.33%;" valign="top">
+                      <div
+                        style="
+                          background-color: #f9fafb;
+                          border-radius: 12px;
+                          padding: 16px;
+                          border: 1px solid #e5e7eb;
+                        "
+                      >
+                        <div
+                          style="
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 11px;
+                            color: #6b7280;
+                            font-weight: 600;
+                            text-transform: uppercase;
+                            letter-spacing: 0.5px;
+                            margin-bottom: 6px;
+                          "
+                        >
+                          Order ID
+                        </div>
+                        <div
+                          style="
+                            font-family:
+                              &quot;Courier New&quot;, Courier, monospace;
+                            font-size: 15px;
+                            color: #111827;
+                            font-weight: 700;
+                          "
+                        >
+                          {{orderId}}
+                        </div>
+                      </div>
+                    </td>
+                    <td style="width: 33.33%; padding-left: 8px" valign="top">
+                      <div
+                        style="
+                          background-color: #f9fafb;
+                          border-radius: 12px;
+                          padding: 16px;
+                          border: 1px solid #e5e7eb;
+                        "
+                      >
+                        <div
+                          style="
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 11px;
+                            color: #6b7280;
+                            font-weight: 600;
+                            text-transform: uppercase;
+                            letter-spacing: 0.5px;
+                            margin-bottom: 6px;
+                          "
+                        >
+                          Order Date
+                        </div>
+                        <div
+                          style="
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 15px;
+                            color: #111827;
+                            font-weight: 700;
+                          "
+                        >
+                          {{orderDate}}
+                        </div>
+                      </div>
+                    </td>
+                    <td style="width: 33.33%; padding-left: 8px" valign="top">
+                      <div
+                        style="
+                          background-color: #f9fafb;
+                          border-radius: 12px;
+                          padding: 16px;
+                          border: 1px solid #e5e7eb;
+                        "
+                      >
+                        <div
+                          style="
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 11px;
+                            color: #6b7280;
+                            font-weight: 600;
+                            text-transform: uppercase;
+                            letter-spacing: 0.5px;
+                            margin-bottom: 6px;
+                          "
+                        >
+                          items
+                        </div>
+                        <div
+                          style="
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 15px;
+                            color: #111827;
+                            font-weight: 700;
+                          "
+                        >
+                          {{totalItems}}
+                        </div>
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <!-- Vouchers Section -->
+          <tr>
+            <td style="padding:0 32px 16px 32px;">
+              <div style="background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%); border-radius:12px; padding:24px; border-left:4px solid #10b981;">
+                <h2 style="margin:0 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:18px; line-height:1.3; color:#111827; font-weight:700;">Your Vouchers</h2>
+                <p style="margin:0 0 20px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#6b7280;">Keep these codes safe and confidential</p>
+                
+                <!-- Voucher Card - Repeat for each voucher -->
+                {{#each vouchers}}
+                <div style="background-color:#ffffff; border-radius:12px; padding:20px; margin-bottom:16px; border:1px solid #e5e7eb; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+                  <!-- Brand & Status Row -->
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom:16px;">
+                    <tr>
+                      <td style="vertical-align:middle;">
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:16px; color:#111827; font-weight:700; margin-bottom:4px;">{{brandName}}</div>
+                        {{#if rewardId}}
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#6b7280;">Reward ID: {{rewardId}}</div>
+                        {{/if}}
+                      </td>
+                      <td align="right" style="vertical-align:middle;">
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:16px; color:#111827; font-weight:800;">₹ {{amount}}</div>
+                      </td>
+                    </tr>
+                  </table>
+
+                  {{#if success_status}}
+                  <!-- Divider -->
+                  <div style="border-top:1px solid #f3f4f6; margin:0 0 16px 0;"></div>
+
+                  <!-- Voucher Details Grid -->
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                      {{#if voucherCode}}
+                      <td style="width:50%; padding-right:12px; padding-bottom:16px;" valign="top">
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#6b7280; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:6px;">Voucher Code</div>
+                        <div style="background-color:#f9fafb; padding:10px 12px; border-radius:8px; border:1px solid #e5e7eb;">
+                          <span style="font-family:'Courier New', Courier, monospace; font-size:14px; color:#111827; font-weight:700; letter-spacing:0.5px;">{{voucherCode}}</span>
+                        </div>
+                      </td>
+                      {{/if}}
+                      {{#if pin}}
+                      <td style="width:50%; padding-left:12px; padding-bottom:16px;" valign="top">
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#6b7280; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:6px;">PIN</div>
+                        <div style="background-color:#f9fafb; padding:10px 12px; border-radius:8px; border:1px solid #e5e7eb;">
+                          <span style="font-family:'Courier New', Courier, monospace; font-size:14px; color:#111827; font-weight:700; letter-spacing:0.5px;">{{pin}}</span>
+                        </div>
+                      </td>
+                      {{/if}}
+                    </tr>
+                    <tr>
+                      <td style="width:50%; padding-right:12px;" valign="top">
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#6b7280; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:6px;">Valid Until</div>
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#111827; font-weight:600;">{{validUntil}}</div>
+                      </td>
+                      <td style="width:50%; padding-left:12px;" valign="top">
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:11px; color:#6b7280; font-weight:600; text-transform:uppercase; letter-spacing:0.5px; margin-bottom:6px;">Status</div>
+                        <div style="font-family:Arial, Helvetica, sans-serif; font-size:14px; color:#10b981; font-weight:700;">{{status}}</div>
+                      </td>
+                    </tr>
+                  </table>
+                  {{/if}}
+
+                  {{#if failed_status}}
+                  <div style="background-color:#fef2f2; border-radius:8px; padding:12px; border-left:3px solid #ef4444;">
+                    <p style="margin:0 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#dc2626; font-weight:700;">Voucher generation failed</p>
+                    {{#if error_message}}
+                    <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#6b7280; line-height:1.5;">{{error_message}} Please contact support for assistance.</p>
+                    {{/if}}
+                  </div>
+                  {{/if}}
+
+                  {{#if pending_status}}
+                  <div style="background-color:#fffbeb; border-radius:8px; padding:12px; border-left:3px solid #f59e0b;">
+                    <p style="margin:0 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#d97706; font-weight:700;">Voucher generation in progress</p>
+                    <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#6b7280; line-height:1.5;">You will receive your voucher shortly</p>
+                  </div>
+                  {{/if}}
+
+                  {{#if refunded_status}}
+                  <div style="background-color:#f0f9ff; border-radius:8px; padding:12px; border-left:3px solid #0891b2;">
+                    <p style="margin:0 0 4px 0; font-family:Arial, Helvetica, sans-serif; font-size:13px; color:#0e7490; font-weight:700;">Amount refunded to your original payment method</p>
+                    <p style="margin:0; font-family:Arial, Helvetica, sans-serif; font-size:12px; color:#6b7280; line-height:1.5;">Please allow 3-7 business days for the refund to reflect</p>
+                  </div>
+                  {{/if}}
+                </div>
+                {{/each}}
+                <!-- End Voucher Card -->
+
+              </div>
+            </td>
+          </tr>
+
+            <!-- Payment Summary -->
+            <tr>
+              <td style="padding: 0 32px 24px 32px">
+                <div
+                  style="
+                    background-color: #f9fafb;
+                    border-radius: 12px;
+                    padding: 20px;
+                    border: 1px solid #e5e7eb;
+                  "
+                >
+                  <h3
+                    style="
+                      margin: 0 0 16px 0;
+                      font-family: Arial, Helvetica, sans-serif;
+                      font-size: 16px;
+                      color: #111827;
+                      font-weight: 700;
+                    "
+                  >
+                    Payment Summary
+                  </h3>
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    border="0"
+                    width="100%"
+                  >
+                    <tr>
+                      <td
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #6b7280;
+                          padding: 8px 0;
+                        "
+                      >
+                        Subtotal
+                      </td>
+                      <td
+                        align="right"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #111827;
+                          padding: 8px 0;
+                          font-weight: 600;
+                        "
+                      >
+                        ₹ {{subtotal}}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #6b7280;
+                          padding: 8px 0;
+                        "
+                      >
+                        Discount
+                      </td>
+                      <td
+                        align="right"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #10b981;
+                          padding: 8px 0;
+                          font-weight: 600;
+                        "
+                      >
+                        - ₹ {{discount}}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #6b7280;
+                          padding: 8px 0;
+                        "
+                      >
+                        Charges
+                      </td>
+                      <td
+                        align="right"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #f59e0b;
+                          padding: 8px 0;
+                          font-weight: 600;
+                        "
+                      >
+                        + ₹ {{charges}}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 14px;
+                          color: #6b7280;
+                          padding: 8px 0;
+                        "
+                      >
+                        Payment Status
+                      </td>
+                      <td align="right" style="padding: 8px 0">
+                        <span
+                          style="
+                            display: inline-block;
+                            padding: 4px 12px;
+                            border-radius: 12px;
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 11px;
+                            font-weight: 700;
+                            text-transform: uppercase;
+                            letter-spacing: 0.5px;
+                            background-color: #d1fae5;
+                            color: #065f46;
+                          "
+                          >{{paymentStatus}}</span
+                        >
+                      </td>
+                    </tr>
+                    <tr>
+                      <td colspan="2" style="padding: 12px 0 8px 0">
+                        <hr
+                          style="
+                            border: none;
+                            border-top: 2px solid #e5e7eb;
+                            margin: 0;
+                          "
+                        />
+                      </td>
+                    </tr>
+                    <tr>
+                      <td
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 16px;
+                          color: #111827;
+                          padding: 8px 0;
+                          font-weight: 700;
+                        "
+                      >
+                        Total Paid
+                      </td>
+                      <td
+                        align="right"
+                        style="
+                          font-family: Arial, Helvetica, sans-serif;
+                          font-size: 16px;
+                          color: #111827;
+                          padding: 8px 0;
+                          font-weight: 800;
+                        "
+                      >
+                        ₹ {{totalPaid}}
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </td>
+            </tr>
+
+            <!-- Important Notice -->
+            {{#if HAS_FAILED_VOUCHERS}}
+            <tr>
+              <td style="padding: 0 32px 24px 32px">
+                <div
+                  style="
+                    background-color: #fffbeb;
+                    border-radius: 12px;
+                    padding: 18px;
+                    border-left: 4px solid #f59e0b;
+                  "
+                >
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    border="0"
+                  >
+                    <tr>
+                      <td style="padding-right: 12px; vertical-align: top">
+                        <div
+                          style="
+                            width: 24px;
+                            height: 24px;
+                            background-color: #fef3c7;
+                            border-radius: 50%;
+                            text-align: center;
+                            line-height: 24px;
+                          "
+                        >
+                          <span style="font-size: 14px">!</span>
+                        </div>
+                      </td>
+                      <td>
+                        <h3
+                          style="
+                            margin: 0 0 8px 0;
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 14px;
+                            color: #111827;
+                            font-weight: 700;
+                          "
+                        >
+                          Important Information
+                        </h3>
+                        <p
+                          style="
+                            margin: 0 0 10px 0;
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 13px;
+                            line-height: 1.6;
+                            color: #6b7280;
+                          "
+                        >
+                          <strong style="color: #111827"
+                            >Failed vouchers:</strong
+                          >
+                          If any voucher shows "failed" status, the amount will
+                          be automatically refunded to your original payment
+                          method within 5-7 business days.
+                        </p>
+                        <p
+                          style="
+                            margin: 0;
+                            font-family: Arial, Helvetica, sans-serif;
+                            font-size: 13px;
+                            line-height: 1.6;
+                            color: #6b7280;
+                          "
+                        >
+                          <strong style="color: #111827"
+                            >Track your order:</strong
+                          >
+                          Visit
+                          <a
+                            href="https://nabu.co.in/check-order/"
+                            style="
+                              color: #0891b2;
+                              text-decoration: none;
+                              font-weight: 600;
+                            "
+                            >nabu.co.in/check-order</a
+                          >
+                          and enter Order ID:
+                          <strong style="color: #111827">{{orderId}}</strong>
+                        </p>
+                      </td>
+                    </tr>
+                  </table>
+                </div>
+              </td>
+            </tr>
+            {{/if}}
+
+            <!-- CTA Button -->
+            <tr>
+              <td align="center" style="padding: 0 32px 32px 32px">
+                <a
+                  href="https://nabu.co.in/check-order/"
+                  style="
+                    display: inline-block;
+                    background-color: #cdff00;
+                    color: #000000;
+                    text-decoration: none;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 15px;
+                    font-weight: 700;
+                    line-height: 48px;
+                    height: 48px;
+                    padding: 0 32px;
+                    border-radius: 12px;
+                    box-shadow: 0 4px 6px -1px rgba(205, 255, 0, 0.3);
+                  "
+                  >Check Order Status</a
+                >
+              </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+              <td style="background-color: #f9fafb; padding: 24px 32px">
+                <div style="text-align: center; margin-bottom: 16px">
+                  <table
+                    role="presentation"
+                    cellpadding="0"
+                    cellspacing="0"
+                    border="0"
+                    style="margin: 0 auto"
+                  >
+                   
+                  </table>
+                </div>
+                <p
+                  style="
+                    margin: 0 0 12px 0;
+                    text-align: center;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 13px;
+                    line-height: 1.6;
+                    color: #6b7280;
+                  "
+                >
+                  Keep your voucher codes confidential. If you didn't make this
+                  purchase, contact us immediately at
+                  <a
+                    href="mailto:care@nabu.co.in"
+                    style="
+                      color: #0891b2;
+                      text-decoration: none;
+                      font-weight: 600;
+                    "
+                    >care@nabu.co.in</a
+                  >
+                </p>
+                <p
+                  style="
+                    margin: 0;
+                    text-align: center;
+                    font-family: Arial, Helvetica, sans-serif;
+                    font-size: 12px;
+                    line-height: 1.5;
+                    color: #9ca3af;
+                  "
+                >
+                  © 2025 Nabu Technologies<br />
+                </p>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
