@@ -498,18 +498,32 @@ const ShopNavigation = () => {
                 <Ticket className="h-4 w-4" />
                 <span className="ml-2">Check Order</span>
               </Link>
-              {/* <Link
-              href="/payment/status"
-              className="flex items-center px-3 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors"
-            >
-              <CircleArrowLeft className="h-4 w-4" />
-              <span className="ml-2">Payment Status</span>
-            </Link> */}
+
+
+              <Link
+                // href="/payment/status"
+                href="/login"
+                className="flex items-center px-3 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors"
+              >
+                <CircleArrowLeft className="h-4 w-4" />
+                <span className="ml-2">Login</span>
+              </Link>
+
+              <Link
+                // href="/payment/status"
+                href="/register"
+                className="flex items-center px-3 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors"
+              >
+                <CircleArrowLeft className="h-4 w-4" />
+                <span className="ml-2">Register</span>
+              </Link>
+
+
               <Link
                 href={bagLink}
                 className="flex items-center px-3 py-2 text-sm font-medium text-neutral-600 hover:text-neutral-900 transition-colors relative bg-brand-logo-green rounded-lg"
               >
-                <Handbag className="h-4 w-4"/>
+                <Handbag className="h-4 w-4" />
                 <ClientOnly>
                   {bagCount > 0 && (
                     <span className="absolute -top-1 -right-1 bg-black/70 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center font-semibold">
